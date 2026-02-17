@@ -1,0 +1,25 @@
+{
+    "services": [
+        {
+            "id": "1",
+            "category": "MC Setup",
+            "title": "Full Server Setup",
+            "description": "BungeeCord, Survival, PvP with Permissions.",
+            "price": "$15"
+        },
+        {
+            "id": "2",
+            "category": "Development",
+            "title": "Custom Plugin",
+            "description": "Java Spigot\/Paper plugins made for you.",
+            "price": "$10+"
+        },
+        {
+            "id": "694fb8e884efc",
+            "category": "Jsis",
+            "title": "Hwhw",
+            "description": "W7wu",
+            "price": "Wjjw"
+        }
+    ]
+}
